@@ -16,5 +16,4 @@ dawson-kpi-platform*.json
 *.pem
 *.p8
 *.key
-.env*
 !.env.example
